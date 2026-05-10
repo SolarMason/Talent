@@ -1,0 +1,83 @@
+{
+  "name": "NEPA·PRO Talent — NYC Personal Management",
+  "short_name": "NP Talent",
+  "description": "Veteran-owned New York City personal management firm. Long-term career strategy and selective representation for working actors. NYC + NEPA.",
+  "start_url": "/?utm_source=pwa",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "portrait-primary",
+  "background_color": "#0a0908",
+  "theme_color": "#0a0908",
+  "lang": "en-US",
+  "dir": "ltr",
+  "categories": ["business", "entertainment", "lifestyle"],
+  "iarc_rating_id": "",
+  "prefer_related_applications": false,
+  "icons": [
+    {"src": "/assets/icon-48.png", "sizes": "48x48", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-76.png", "sizes": "76x76", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-120.png", "sizes": "120x120", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-152.png", "sizes": "152x152", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-167.png", "sizes": "167x167", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "/assets/icon-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-384.png", "sizes": "384x384", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "/assets/icon-1024.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any"}
+  ],
+  "screenshots": [
+    {
+      "src": "/assets/og-image.jpg",
+      "sizes": "1200x630",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "NEPA·PRO Talent — homepage"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Send Materials",
+      "short_name": "Inquire",
+      "description": "Send headshot, reel, and resume",
+      "url": "/?utm_source=pwa-shortcut#submit",
+      "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192"}]
+    },
+    {
+      "name": "Roster",
+      "short_name": "Roster",
+      "description": "Featured artists and open positions",
+      "url": "/?utm_source=pwa-shortcut#roster",
+      "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192"}]
+    },
+    {
+      "name": "Call · Text 570·677·7971",
+      "short_name": "Call",
+      "description": "Direct line to the manager",
+      "url": "tel:+15706777971",
+      "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192"}]
+    },
+    {
+      "name": "Contact",
+      "short_name": "Contact",
+      "description": "Get in touch",
+      "url": "/?utm_source=pwa-shortcut#contact",
+      "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192"}]
+    }
+  ],
+  "related_applications": [],
+  "share_target": {
+    "action": "/?utm_source=share",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}
